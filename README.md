@@ -82,10 +82,10 @@ If you also publish the Power BI `.pbix` file, you can add it to this repository
 
 ## Author
 
-**Your Name**  
+**Tech Sophia**  
 *Aspiring Data Analyst | Power BI*
 
-Connect with me on [LinkedIn](https://www.linkedin.com/) or explore more of my work in my GitHub repositories.
+Connect with me on [LinkedIn](https://www.linkedin.com/oguji-sophia-b79ab71a6) or explore more of my work in my GitHub repositories.
 
 ---
 
